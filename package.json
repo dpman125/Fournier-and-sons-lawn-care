@@ -1,0 +1,30 @@
+{
+  "name": "fournier-and-sons-lawn-care",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/index.js",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "node server/index.js",
+    "build": "cd client && npm run build",
+    "start": "node server/index.js",
+    "install:client": "cd client && npm install",
+    "setup": "npm install && cd client && npm install"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dpman125/Fournier-and-sons-lawn-care.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dpman125/Fournier-and-sons-lawn-care/issues"
+  },
+  "homepage": "https://github.com/dpman125/Fournier-and-sons-lawn-care#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
