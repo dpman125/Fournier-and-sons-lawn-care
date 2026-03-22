@@ -15,7 +15,7 @@ export default function Contact() {
                                 <span className="contact-icon">📞</span>
                                 <div>
                                     <strong>Call or Text</strong>
-                                    <p>(+1 (443) 879-7327)</p>
+                                    <p>+1 (443) 879-7327</p>
                                 </div>
                             </div>
                             <div className="contact-method">
